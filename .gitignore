@@ -1,0 +1,10 @@
+# Compiled Java classes
+*.class
+bin/
+
+# Generated Javadoc
+doc/
+
+# OS junk
+.DS_Store
+Thumbs.db
